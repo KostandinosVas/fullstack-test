@@ -27,6 +27,8 @@ let notes = [
   },
 ]
 
+
+
 app.use(express.json())
 
 app.get('/api/notes', (request, response) => {
